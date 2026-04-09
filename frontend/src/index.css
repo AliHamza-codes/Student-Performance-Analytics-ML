@@ -1,0 +1,24 @@
+/* RESET EVERYTHING TO REMOVE WHITE EDGES */
+* {
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* FORCE FULL SCREEN NAVY BACKGROUND */
+html, body, #root {
+  width: 100% !important;
+  height: 100vh !important;
+  min-height: 100vh !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background-color: #0f172a !important; /* Deep Navy Base */
+  overflow-x: hidden;
+  display: block;
+}
+
+/* Ensure no default React padding interferes */
+#root {
+  display: flex;
+  flex-direction: column;
+}
